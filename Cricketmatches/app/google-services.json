@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "689629949553",
+    "project_id": "cricketmatches-403d6",
+    "storage_bucket": "cricketmatches-403d6.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:689629949553:android:0743d75dcbae61f1cb35d0",
+        "android_client_info": {
+          "package_name": "com.example.cricketmatches"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYpR7Z8MBiE2eHmtx5DsRszMgvgENVDMA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

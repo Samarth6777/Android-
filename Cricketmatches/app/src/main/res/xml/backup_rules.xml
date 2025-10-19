@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude specific files and folders from backup -->
+    <exclude domain="sharedpref" path="sensitive_data.xml"/>
+    <exclude domain="file" path="temp_files"/>
+</full-backup-content> 
